@@ -1,0 +1,108 @@
+.skills-section {
+    width: 100%;
+}
+
+.skills-section .skills-div {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 2% 0;
+}
+
+.skills-box {
+    width: 20%;
+    height: 450px;
+    background-color: var(--color-500);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.skills-text {
+    padding: 0 10%;
+    opacity: 0;
+    visibility: hidden;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+    background-color: var(--color-500);
+}
+
+.skills-text p {
+    text-align: center;
+    font-size: 1.1rem;
+    color: var(--color-100);
+}
+
+.skills-text-icon {
+    background-color: var(--color-500);
+    margin-top: 10%;
+    gap: 25px;        /* Ajoute de l'espace entre tes logos */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+    transition: all 0.3s ease-in-out;
+    opacity: 0;
+}
+
+.skills-text-icon i {
+    background-color: var(--color-500);
+    color: var(--color-100);
+    font-size: 2rem;
+}
+
+.skills-box:hover {
+    transform: translateY(-10px);
+}
+
+.skills-box:hover .skills-icons {
+    transform: translateY(-100%);
+}
+
+.skills-box:hover .skills-text {
+    visibility: visible;
+    color: var(--color-100);
+    opacity: 1;
+    max-height: 200px;
+}
+
+.skills-box:hover .skills-text-icon {
+    visibility: visible;
+    opacity: 100;
+}
+
+.skills-box .skills-icons {
+    color: var(--color-100);
+    background-color: var(--color-500);
+    font-size: 2.5rem;
+    transition: all 0.5s ease-in-out;
+}
+
+/* PORTFOLIO TITLE */
+.about-div {
+    width: 100%;
+    padding: 2% 2%;
+    margin-top: 5%;
+}
+
+.about-div a, p {
+    background: none;
+    color: var(--color-500);
+}
+
+.about-div a {
+    text-decoration: underline;
+}
+
+.about-div p {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
